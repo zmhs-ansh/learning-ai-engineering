@@ -1,0 +1,54 @@
+6-Month AI Engineer Roadmap
+Ansh Gautam · 28 December 2026 to 27 June 2027
+Goal and assumptions
+Become an engineer who can build, ship and explain LLM applications, and be ready to apply for well-paid AI engineering internships and junior roles. No plan can guarantee a job, but working projects you can defend in an interview give you a strong chance.
+•	You are already comfortable with basic Python. OOP is the main gap.
+•	You study about 3 hours on weekdays and 5 hours on Saturday, alongside college. Tell me if your hours differ.
+•	Topics are in prerequisite order. SQL, testing, evals, tool use and agents are added because AI engineering work often needs them.
+Daily routine
+Block (Monday to Friday)	Time	What you do
+Learn	60 min	One concept with me, then answer the practice questions
+Build	90 min	Type the code yourself, break it, fix it
+Problem solving	20 min	One DSA problem (arrays, hashing, trees, graphs)
+Review	10 min	Write 3 lines on what you learned, then commit to GitHub
+Saturday is for 5 hours of project work. On Sunday, rest and spend 30 minutes on a revision quiz. In exam weeks, drop to 45 minutes a day and shift the plan instead of skipping topics.
+Month 1: engineering core (weeks 1 to 4)
+Week	Topics	Proof you’re done
+1	Linux terminal, Git and GitHub, virtual environments	A repo set up entirely from the terminal
+2	OOP: classes, objects, composition, inheritance	A small library system built with classes
+3	Production Python: project layout, type hints, errors, logging, pytest	A tested command-line tool
+4	HTTP and REST APIs, JSON, status codes, authentication	A script that calls a public API and handles failures
+Month 2: backend (weeks 5 to 10)
+Week	Topics	Proof you’re done
+5	Pydantic	Validated data models for your tool
+6	Async and await	Concurrent API calls, with timings compared
+7 to 8	FastAPI, SQL and PostgreSQL	A REST API with a database and tests
+9	Docker	The API running in containers
+10	Project 1: deploy the API	A public URL and a clear README
+Month 3: LLM engineering (weeks 11 to 15)
+Week	Topics	Proof you’re done
+11	LLM internals: tokens, embeddings, attention, context window, temperature	You can explain each one without notes
+12	LLM APIs, streaming, structured outputs, tool use	A model that returns validated data
+13	Token economics and prompt caching	A cost and latency comparison with and without caching
+14	Context engineering	A chat app that manages long history
+15	Project 2: AI assistant API	Deployed, with cost logging
+Start applying for internships from week 14. Don’t wait for month 6.
+Months 4 and 5: production RAG (weeks 16 to 22)
+Week	Topics	Proof you’re done
+16	Embeddings and vector search	Semantic search over your notes
+17	Document ingestion and chunking	A repeatable ingestion pipeline
+18	Hybrid retrieval and reranking	Retrieval scores before and after reranking
+19	Citations and grounding	Answers that cite sources or say they don’t know
+20	Evaluation of retrieval and answers	A test set of 50 questions
+21	Monitoring, caching, cost control, prompt injection defence	Logs and a short security checklist
+22	Project 3: production RAG app	Deployed, evaluated and demonstrated on video
+Month 6: get hired (weeks 23 to 26)
+Week	Focus	Proof you’re done
+23	Agents and tool orchestration	A small agent with limits on what it can do
+24	Portfolio, resume, LinkedIn	Three polished projects on GitHub
+25	Interview practice: Python, DSA, system design	Two mock interviews
+26	Targeted applications and referrals	A tracker with applications and follow-ups
+Rules that keep this working
+•	Try each problem for 20 minutes before asking for a hint.
+•	Use AI tools to explain and review, but write core code yourself until you can debug it.
+•	Don’t start a new week until you can do its proof task. Send me your college timetable and assignments, and we’ll fit them in.
