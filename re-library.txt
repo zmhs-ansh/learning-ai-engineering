@@ -1,0 +1,32 @@
+i am having problem to learn the content of this re library (Regular expression operations) so i will make notes here
+
+we use r at begning of the string so that python do not take any special charcter with the backlash like /T
+if we print('/thellow')the output is '  hellow' but if we do (r'/thellow') then it print '/thellow'
+
+. - any character expect new line
+\d - number (0-9)
+\D - not number (0-9)
+\w - word character [ (0-9) , (a-z) , (A-Z) , _]
+\W - not a word character
+\s - whitespace (tab , newline , space)
+\S - not whitespace (tab , newline , space)
+
+\b - word boundary (after a space or something if the character matches it show result)
+\B - not word boundary
+\^ - begning of the string
+\$ - end of the string
+
+[] - it is a character set , whetever inside it will be matched (like[12345] it will match number 1 to 5)
+     [1-5] will match number 1 to 5
+     [^1-5] ^ at the begning it will tell that not including the number 1 to 5
+
+|  - either or
+() - group
+
+quantifiers:-
+*  - 0 or more
++  - 1 or more
+?  - 0 or 1 (it is used after what we want not it can miss)
+{} - the exact number
+{3,4} - minimum to maximum
+

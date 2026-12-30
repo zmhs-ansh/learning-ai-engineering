@@ -1,0 +1,189 @@
+ACME AI Handbook  |  CONFIDENTIAL  |  Draft v2.3
+
+==============================================
+        MACHINE  LEARNING   HANDBOOK
+==============================================
+
+TABLE OF CONTENTS
+CHAPTER 1  Introduction ........................ 2
+CHAPTER 2  Data Collection ..................... 3
+Chapter III - Data Cleaning .................... 4
+CHAPTER 4: Model Training ...................... 5
+Appendix A. Traps and Edge Cases ............... 6
+
+----------------------------------------------
+[DRAFT] [DO NOT DISTRIBUTE]
+Last updated: 30/12/2026, 2026-12-30, Dec 30, 2026
+Contact: support@example.com   |   +91-00000-00000
+Website: https://www.example.com/docs?page=1&ref=abc
+
+Page 1 of 6
+© 2026 Acme Learning Pvt. Ltd. All rights reserved.
+ACME AI Handbook  |  CONFIDENTIAL  |  Draft v2.3
+
+CHAPTER 1
+INTRODUCTION
+
+1.1 What is Machine Learning?
+Machine learning is a way of teach-
+ing computers to find patterns in data, in-
+stead of writing every rule by hand. It is used
+in spam filters, recommen-
+dation systems and speech recognition [1].
+
+1.1.1 A simple example
+A model looks at 10,000 emails   and   learns which
+words often appear in spam (Sharma, 2020).[2]
+
+## Why does it matter?
+**Important:** bad data gives a __bad__ model.
+*Garbage in, garbage out.*
+
+• Supervised learning
+● Unsupervised learning
+▪ Reinforcement learning
+▸ Semi-supervised learning
+◦ Self-supervised learning
+■ Online learning
+➤ Transfer learning
+✓ Active learning
+★ Federated learning
+- Batch learning
+* Ensemble learning
++ Deep learning
+
+_______________________________________________
+[1] Example reference, Intro to ML, p. 12.
+[2] Example reference, Spam Filtering, pp. 3-7.
+
+Page 2 of 6
+© 2026 Acme Learning Pvt. Ltd. All rights reserved.
+ACME AI Handbook  |  CONFIDENTIAL  |  Draft v2.3
+
+## CHAPTER 2: Data Collection
+
+2.1    Sources of data
+	Data can come from   files,	APIs,   databases and web pages.
+2.2 Raw web text
+<div class="content"><h2>Customer Reviews</h2>
+<p>The product is <b>great</b> &amp; cheap.&nbsp;Rating: 4&#47;5</p>
+<br/><a href="http://example.com">Click here</a></div>
+<!-- TODO: remove this comment -->
+<script>alert('ad');</script>
+
+2.3 Social media text
+Loved it!!!!!!   Sooooo gooood :) :-( #MachineLearning @acme_ai
+WHY IS THIS SO SLOW???
+
+2.4 Steps
+1. Collect the data.
+2) Check the data.
+(3) Label the data.
+a. Store it.
+b) Back it up.
+i. Daily
+ii. Weekly
+IV. Monthly
+
+| Source   | Rows  | Missing |
+|----------|-------|---------|
+| CSV      | 1,200 | 3.5%    |
+| API      |   850 | N/A     |
+| Web      |    -- | null    |
+
+Advertisement: Subscribe now! Click here to read more...
+
+Page 3 of 6
+© 2026 Acme Learning Pvt. Ltd. All rights reserved.
+ACME AI Handbook  |  CONFIDENTIAL  |  Draft v2.3
+
+Chapter III - DATA CLEANING
+
+3.1 Unicode problems
+“Smart quotes” and ‘single quotes’ differ from "straight" ones.
+En dash – em dash — ellipsis … and three dots ...
+Ligatures: ﬁle, ﬂow, eﬃcient.
+Non breaking spaces and zero​width​ characters hide here.
+A soft­hyphen hides in­side words.
+Full-width text: ＡＩ　２０２６
+
+3.2 Encoding errors (mojibake)
+Itâ€™s a cafÃ© with â€œgreatâ€ coffee for â‚¹150.
+
+3.3 OCR errors
+Tbe rnodel was trainecl on l0,OOO irnages.
+T h i s   l i n e   i s   s p a c e d   o u t.
+
+3.4 Duplicates
+Clean data improves model accuracy.
+Clean data improves model accuracy.
+clean data  improves model accuracy
+Clean data improves model accuracy!
+
+
+
+3.5 Broken lines
+This sentence has been wrapped
+in the middle by a PDF exporter and
+should be one single line.
+
+Page 4 of 6
+© 2026 Acme Learning Pvt. Ltd. All rights reserved.
+ACME AI Handbook  |  CONFIDENTIAL  |  Draft v2.3
+
+CHAPTER 4
+MODEL TRAINING
+
+4.1 Splitting the data
+Keep 80% for training and 20% for testing.
+
+### 4.1.1 Code (keep this exactly!)
+```python
+# This is a comment, NOT a markdown heading
+from sklearn.model_selection import train_test_split
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
+```
+
+4.2 Measuring error
+> Note: lower error is usually better.
+MSE = (1/n) * Σ (y_i - ŷ_i)²
+
+4.3 Further reading
+See [the guide](https://example.com/guide) and ![logo](logo.png).
+See Figure 4.1, Table 2 and Section 3.1 for details.
+[Figure 4.1: Training curve]
+~~Old method~~ New method.
+
+*** END OF CHAPTER ***
+
+Page 5 of 6
+© 2026 Acme Learning Pvt. Ltd. All rights reserved.
+ACME AI Handbook  |  CONFIDENTIAL  |  Draft v2.3
+
+Appendix A. Traps and Edge Cases
+
+These lines LOOK like noise but carry real meaning.
+
+3.1 is the version of the library we tested.
+3.14 is approximately pi.
+The temperature dropped to
+- 5 degrees overnight.
+C# and F# are programming languages.
+#1 priority: protect the data.
+2 * 3 * 4 = 24
+Use <b> to make text bold in HTML.
+CHAPTER 4 of the story was my favourite.
+The file is named my__init__.py
+Scores: [1, 2, 3]
+The year was
+2026.
+It was a well-
+known, state-of-the-art method.
+
+--- END OF DOCUMENT ---
+
+Page 6 of 6
+© 2026 Acme Learning Pvt. Ltd. All rights reserved.
